@@ -1,0 +1,4 @@
+seed,layer,token,selected_val_accuracy,selected_test_accuracy
+42,0,cls,1.0,0.9833333333333333
+43,2,cls,1.0,0.9933333333333333
+44,2,cls,1.0,0.9966666666666667

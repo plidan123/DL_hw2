@@ -1,0 +1,69 @@
+{
+  "args": {
+    "device": "mps",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "epochs": 100,
+    "patience": 15,
+    "lr": 0.001,
+    "batch_size": 32,
+    "timing_repeats": 10
+  },
+  "python": "3.12.6",
+  "torch": "2.14.0",
+  "numpy": "2.4.4",
+  "device": "mps",
+  "dataset": "UEA ArticularyWordRecognition; official test split",
+  "analysis": "per-sample 37x64 token matrices, uncentered SVD, epsilon rank = count(s_j/s_1 > epsilon)",
+  "compression": "post-training truncated SVD of attention Q/K/V/out, no fine-tuning",
+  "epsilons": [
+    0.01,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "q_svd_ranks": [
+    4,
+    8,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "strategies": {
+    "uniform_r8": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "uniform_r16": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "uniform_r24": [
+      24,
+      24,
+      24,
+      24
+    ],
+    "early_heavy": [
+      8,
+      8,
+      24,
+      24
+    ],
+    "late_heavy": [
+      24,
+      24,
+      8,
+      8
+    ]
+  }
+}

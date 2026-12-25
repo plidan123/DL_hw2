@@ -1,0 +1,24 @@
+{
+  "device": "mps",
+  "epochs": 100,
+  "patience": 15,
+  "batch_size": 32,
+  "lr": 0.001,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "dataset": "UEA ArticularyWordRecognition",
+  "train_n": 220,
+  "validation_n": 55,
+  "test_n": 300,
+  "channels": 9,
+  "length": 144,
+  "classes": 25,
+  "hardware": "macOS-15.6-arm64-arm-64bit",
+  "cpu": "arm",
+  "torch": "2.14.0",
+  "numpy": "2.4.4",
+  "upstream_commit": "68859aacd1e9a1353c88c67313a300bd96643074"
+}

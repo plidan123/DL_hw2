@@ -1,0 +1,71 @@
+{
+  "device": "mps",
+  "epochs": 45,
+  "patience": 45,
+  "batch_size": 64,
+  "lr": 0.0003,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "rows": 69680,
+  "boundaries": [
+    0,
+    48776,
+    59228,
+    69680
+  ],
+  "mean": [
+    7.445061206817627,
+    1.957032561302185,
+    4.549657821655273,
+    0.693629801273346,
+    2.9160351753234863,
+    0.7804794311523438,
+    16.29029655456543
+  ],
+  "std": [
+    6.26972770690918,
+    2.088902711868286,
+    6.080807209014893,
+    1.9053171873092651,
+    1.1705905199050903,
+    0.659203290939331,
+    8.345760345458984
+  ],
+  "window_counts": [
+    1521,
+    323,
+    323
+  ],
+  "dataset": "ETT1_linear",
+  "channels": [
+    "HUFL",
+    "HULL",
+    "MUFL",
+    "MULL",
+    "LUFL",
+    "LULL",
+    "OT"
+  ],
+  "patch_lengths": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    16
+  ],
+  "context": 96,
+  "horizon": 24,
+  "stride": 32,
+  "hardware": "macOS-15.6-arm64-arm-64bit",
+  "torch": "2.14.0",
+  "numpy": "2.4.4",
+  "upstream_commit": "b1c100effb9c27cd25de07e91de7f9005d18d5e7",
+  "validation_selection": "0.5 * clean MSE + 0.5 * random-target-last-half MSE",
+  "training_patch_mask_probability": 0.2,
+  "training_one_channel_trailing_block_probability": 0.5
+}

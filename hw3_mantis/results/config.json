@@ -1,0 +1,28 @@
+{
+  "args": {
+    "device": "mps",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "epochs": 70,
+    "patience": 12,
+    "lr": 0.001,
+    "baseline_batch_size": 32,
+    "mantis_batch_size": 16,
+    "timing_repeats": 3
+  },
+  "checkpoint": "paris-noah/MantisV2",
+  "checkpoint_revision": "8f6ca35cb54ab14b120618943c6fca5ddf5a76a6",
+  "source_commit": "23ecfe493830db177546ef159947de7d79a573bd",
+  "python": "3.12.6",
+  "torch": "2.14.0",
+  "numpy": "2.4.4",
+  "sklearn": "1.8.0",
+  "device": "mps",
+  "dataset": "UEA ArticularyWordRecognition",
+  "splits": "official test; stratified 80/20 train/validation per seed",
+  "input_length": 512,
+  "probe_alpha": 10.0
+}
